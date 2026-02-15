@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="anime.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- =======================
+         HEADER SECTION
+    ======================== -->
+    <header class="header">
+
+        <!-- Logo -->
+        <div class="logo">
+            <i class="fas fa-play-circle"></i>
+            <span>AnimeHub</span>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <a href="#" class="nav-tab active">Movies</a>
+            <a href="#" class="nav-tab">Series</a>
+        </nav>
+
+        <!-- Search + User Icons -->
+        <div class="search-bar">
+            <!-- Search Input -->
+            <input 
+                type="text" 
+                class="search-input"
+                placeholder="Type to search..."
+            />
+
+            <!-- Icons -->
+            <div class="user-actions">
+                <i class="fas fa-cog" style="cursor: pointer;"></i>
+                <i class="fas fa-user-circle" style="cursor: pointer; color: rgb(167, 39, 39);"></i>
+            </div>
+        </div>
+
+    </header>
+    <!-- END HEADER -->
+
+    <div class="main-container">
+        <aside class="side-bar">
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Menu</h3>
+                <a href="#" class="sidebar-item active">
+                    <i class="fas fa-home" ></i>Home
+                </a>
+
+                <a href="#" class="sidebar-item ">
+                    <i class="fas fa-user" ></i>Community
+                </a>
+
+                <a href="#" class="sidebar-item ">
+                    <i class="fas fa-calendar"></i>Events
+                </a>
+            </div>
+
+            <div class="section">
+                <h3 class="sidebar-title">Categories</h3>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-film" ></i>Movies
+                </a>
+
+                <a href="#" class="sidebar-item ">
+                    <i class="fas fa-clock" ></i>Recent
+                </a>
+
+                <a href="#" class="sidebar-item ">
+                    <i class="fas fa-layer-group"></i>Genre
+                </a>
+            </div>
+
+            <div class="section">
+                <h3 class="sidebar-title">General</h3>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-film" ></i>Settings
+                </a>
+
+                <a href="#" class="sidebar-item ">
+                    <i class="fas fa-clock" ></i>Sign In
+                </a>
+            </div>
+
+        </aside>
+        <main class="content">
+            <div class="hero-section">
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Jujutsu Kaisen</h1>
+                        <p class="hero-description">
+                            After swallowing a powerful cursed object, Yuji Itadori becomes the host of the deadly 
+                            Sukuna and is thrust into the world of jujutsu sorcery. At Tokyo Jujutsu High, 
+                            Yuji trains with skilled sorcerers like Gojo Satoru and Megumi Fushiguro to fight dangerous curses that threaten humanity. Filled with intense battles, emotional moments, and incredible animation, 
+                            Jujutsu Kaisen delivers a gripping supernatural adventure from start to finish.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#" class="btn btn-primary">
+                                <i class="fas fa-play"></i>Story</a>
+
+                            <a href="#" class="btn btn-secondary">
+                                <i class="fas fa-users"></i>Actors</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+            </div>
+
+        <section class="section">
+            <h2 class="section-title">Top Rated Anime</h2>
+            <div class="anime-grid" id="animegrid">
+                <!-- Anime cards will be loaded via api -->
+                 
+            </div>
+        </section>
+        </main>
+
+        <div class="sidebar-right">
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Popular Anime</h3>
+                <div class="popular-item">
+                    <div class="popular-poster" style="background-image: url('https://external-preview.redd.it/9tfPvTUovgRVPacwQk89-Z4ryKto0YZmzQJZ57qPY4c.jpg?auto=webp&s=66c306d76ed46c9ea0dc6f102060ab4d57840886');"></div>
+                    <div class="popular-info">
+                        <h4>Black Clover</h4>
+                        <p>4 Seasons</p>
+                    </div>
+                </div>
+
+                <div class="popular-item">
+                    <div class="popular-poster" style="background-image: url('https://th.bing.com/th/id/OIP.Ux6ONNmVtPZVMfE8llGByAHaEK?w=202&h=113&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3');"></div>
+                    <div class="popular-info">
+                        <h4>Gachiakuta</h4>
+                        <p>More than 20 episodes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Watch List</h3>
+                <div class="popular-item">
+                    <div class="popular-poster" style="background-image: url('https://wallpapercave.com/wp/wp9021832.jpg');"></div>
+                    <div class="popular-info">
+                        <h4>One Punch Man</h4>
+                        <p>Resumed Episodes 5</p>
+                    </div>
+                </div>
+
+                <div class="popular-item">
+                    <div class="popular-poster" style="background-image: url('https://images8.alphacoders.com/137/1375862.jpg');"></div>
+                    <div class="popular-info">
+                        <h4>Demon Slayer</h4>
+                        <p>From Season 4</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="anime.js"></script>
+
+</body>
+</html>
